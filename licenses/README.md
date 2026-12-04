@@ -1,6 +1,9 @@
 # Fonts
 
-The profile cards embed subsets of two typefaces, both under the SIL Open Font License 1.1:
+The profile cards embed subsets of the typefaces used on [shochcho.dev](https://www.shochcho.dev), all under the SIL Open Font License 1.1:
 
-- **IBM Plex Mono** (Regular, Medium): [OFL-ibm-plex-mono.txt](OFL-ibm-plex-mono.txt). Also in `scripts/fonts/` for the arena card.
-- **Shippori Mincho B1** (Medium, Latin): [OFL-shippori-mincho-b1.txt](OFL-shippori-mincho-b1.txt).
+- **Shippori Mincho B1** (Medium, ExtraBold, Latin): [OFL-shippori-mincho-b1.txt](OFL-shippori-mincho-b1.txt).
+- **Zen Kaku Gothic New** (Regular, Bold, Latin): [OFL-zen-kaku-gothic-new.txt](OFL-zen-kaku-gothic-new.txt).
+- **Yuji Syuku** (the brush kanji): [OFL-yuji-syuku.txt](OFL-yuji-syuku.txt).
+
+`scripts/fonts/` holds the two files the live arena card needs.
