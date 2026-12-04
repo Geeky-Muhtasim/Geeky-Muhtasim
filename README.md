@@ -22,25 +22,24 @@
 I build secure, production-grade systems for the financial sector by day and study how language models work by night. At **Bangladesh Finance PLC** I design and ship the software behind the company's move from paper to paperless. From 2023 to 2025 I was an applied NLP researcher at **CCDS, Independent University, Bangladesh**; today I continue that research independently, on romanized input in multilingual vision-language models, adversarial Bangla prompts, and reinforcement learning.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/research-night.svg" />
-  <img src="assets/research.svg" width="100%" alt="Research focus: natural language processing, language modeling, mechanistic interpretability, AI in education, AI in cybersecurity, human-computer interaction, multilingual vision-language models, and reinforcement learning." />
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/record-night.svg" />
   <img src="assets/record.svg" width="100%" alt="Record: 5 publications, 36 citations, h-index 3, 13 projects at work, 3 years in research, 1.5 years in industry. Top-3 at the BEA 2025 Shared Task; first-author paper at CHI EA 2025; SOMAJGYAAN at IJCNLP-AACL 2025; SIGCHI Winter School 2024; BFL Prohori is live; 60% faster audit cycles; eKYC onboarding in about 5 minutes." />
 </picture>
 
-<details>
-<summary><b>Publications</b></summary>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/research-night.svg" />
+  <img src="assets/research.svg" width="100%" alt="Research focus: natural language processing, language modeling, mechanistic interpretability, AI in education, AI in cybersecurity, human-computer interaction, multilingual vision-language models, and reinforcement learning." />
+</picture>
 
-- **SOMAJGYAAN: A Dataset for Evaluating LLMs on Bangla Culture, Social Knowledge, and Low-Resource Language Adaptation**. IJCNLP-AACL 2025.
-- **Improving User Engagement and Learning Outcomes in LLM-Based Python Tutor: A Study of PACE**. CHI EA 2025, first author. [ACM Digital Library](https://dl.acm.org/doi/10.1145/3706599.3720240)
-- **BD at BEA 2025 Shared Task: MPNet Ensembles for Pedagogical Mistake Identification and Localization in AI Tutor Responses**. BEA 2025, Top-3. [ACL Anthology](https://aclanthology.org/2025.bea-1.102/) · [arXiv](https://arxiv.org/abs/2506.01817)
-- **AlphaBorno at BLP-2025 Task 2: Code Generation with Structured Prompts and Execution Feedback**. BLP-2025, IJCNLP-AACL 2025.
-- **Fruit Quality Detection and Monitoring System**. IEEE ICCSCE 2023. [IEEE Xplore](https://ieeexplore.ieee.org/document/10237165/)
-
-</details>
+<!-- papers:start -->
+<a href="https://scholar.google.com/citations?user=mBApasAAAAAJ&amp;hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/publications-night.svg" /><img src="assets/publications.svg" width="100%" alt="Publications, with citations from Google Scholar" /></picture></a>
+<a href="https://aclanthology.org/people/muhtasim-ibteda-shochcho"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-1-night.svg" /><img src="assets/pub-1.svg" width="100%" alt="SOMAJGYAAN: A Dataset for Evaluating LLMs on Bangla Culture, Social Knowledge, and Low-Resource Language Adaptation. Proceedings of the 14th International Joint Conference on Natural Language Processing and the Asia-Pacific Chapter of the ACL (IJCNLP-AACL 2025), 2025. Author page on ACL Anthology." /></picture></a>
+<a href="https://dl.acm.org/doi/10.1145/3706599.3720240"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-2-night.svg" /><img src="assets/pub-2.svg" width="100%" alt="Improving User Engagement and Learning Outcomes in LLM-Based Python Tutor: A Study of PACE. Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA 2025), 2025. Read on ACM Digital Library." /></picture></a>
+<a href="https://aclanthology.org/2025.bea-1.102/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-3-night.svg" /><img src="assets/pub-3.svg" width="100%" alt="BD at BEA 2025 Shared Task: MPNet Ensembles for Pedagogical Mistake Identification and Localization in AI Tutor Responses. 20th Workshop on Innovative Use of NLP for Building Educational Applications (BEA 2025), 2025. Read on ACL Anthology." /></picture></a>
+<a href="https://aclanthology.org/people/muhtasim-ibteda-shochcho"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-4-night.svg" /><img src="assets/pub-4.svg" width="100%" alt="AlphaBorno at BLP-2025 Task 2: Code Generation with Structured Prompts and Execution Feedback. Second Workshop on Bangla Language Processing (BLP-2025), IJCNLP-AACL 2025, 2025. Author page on ACL Anthology." /></picture></a>
+<a href="https://ieeexplore.ieee.org/document/10237165/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-5-night.svg" /><img src="assets/pub-5.svg" width="100%" alt="Fruit Quality Detection and Monitoring System. 2023 IEEE 13th International Conference on Control System, Computing and Engineering (ICCSCE), 2023. Read on IEEE Xplore." /></picture></a>
+<p align="right"><sub><a href="https://arxiv.org/abs/2506.01817">BD at BEA 2025 Shared Task on arXiv</a> · <a href="https://scholar.google.com/citations?user=mBApasAAAAAJ&amp;hl=en">All citations on Google Scholar</a></sub></p>
+<!-- papers:end -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/work-night.svg" />
@@ -48,26 +47,14 @@ I build secure, production-grade systems for the financial sector by day and stu
 </picture>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/path-night.svg" />
+  <img src="assets/path.svg" width="100%" alt="The path, newest first: Software Developer at Bangladesh Finance PLC (Sep 2025 to present); Software Engineer Intern there (Apr to Aug 2025); Research Intern at CCDS, IUB (Dec 2024 to Aug 2025); Junior ML Engineer at Omdena (Jan to Jul 2024); Undergraduate Researcher at CCDS (Oct 2023 to Nov 2024); BSc in Computer Science and Engineering, IUB (2020 to 2024). With awards, service, teaching and certifications." />
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/skills-night.svg" />
   <img src="assets/skills.svg" width="100%" alt="Skill tree: Python, Go, TypeScript, C#, SQL and C++; PyTorch, Hugging Face, LangChain and RAG; FastAPI, ASP.NET Core, React, Next.js and Flutter; PostgreSQL, Oracle and SQL Server; Wazuh, YARA and SIEM correlation; Docker, Kubernetes, Linux and Kafka; research methods." />
 </picture>
-
-<details>
-<summary><b>The path</b></summary>
-
-| Role | Organization | Period |
-| --- | --- | --- |
-| Software Developer (Officer Grade-I), IT Division | Bangladesh Finance PLC | Sep 2025 to present |
-| Research Intern | CCDS, Independent University, Bangladesh | Dec 2024 to Aug 2025 |
-| Software Engineer (Intern) | Bangladesh Finance PLC | Apr 2025 to Aug 2025 |
-| Undergraduate Researcher | CCDS, Independent University, Bangladesh | Oct 2023 to Nov 2024 |
-| Junior ML Engineer (Volunteer) | Omdena Liberia Chapter | Jan 2024 to Jul 2024 |
-
-**Education:** BSc in Computer Science and Engineering, Independent University, Bangladesh (2020 to 2024). Thesis: *PACE: Python AI Companion for Enhanced Engagement*, supervised by Dr. Amin Ahsan Ali.
-
-**Teaching:** invited to train EBL Bank IT staff on AI applications, threats, security, privacy and governance (2026); volunteer course support for a cybersecurity instructor; mentoring university students.
-
-</details>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Geeky-Muhtasim/Geeky-Muhtasim/output/arena-night.svg" />
@@ -79,6 +66,11 @@ I build secure, production-grade systems for the financial sector by day and stu
   <img src="https://raw.githubusercontent.com/Geeky-Muhtasim/Geeky-Muhtasim/output/snake-light.svg" width="100%" alt="A snake eating the contribution graph." />
 </picture>
 
-<p align="center"><b>縁</b><br />PhD supervision, research collaborations and engineering roles: <a href="mailto:sho25100@gmail.com">sho25100@gmail.com</a></p>
+<a href="mailto:sho25100@gmail.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contact-night.svg" />
+    <img src="assets/contact.svg" width="100%" alt="Let's begin a conversation. PhD supervision, research collaborations and engineering roles: sho25100@gmail.com" />
+  </picture>
+</a>
 
-<sub>Cards follow the ink theme of <a href="https://www.shochcho.dev">shochcho.dev</a>, day and night. The arena and the snake redraw themselves every day from live GitHub data (<a href=".github/workflows/arena.yml">workflow</a>).</sub>
+<sub>Cards follow the ink theme of <a href="https://www.shochcho.dev">shochcho.dev</a>, day and night. The same facts are on its <a href="https://www.shochcho.dev/plain">plain text page</a>. The arena and the snake redraw themselves every day from live GitHub data (<a href=".github/workflows/arena.yml">workflow</a>).</sub>
